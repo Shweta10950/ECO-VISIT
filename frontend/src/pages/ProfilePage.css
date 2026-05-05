@@ -1,0 +1,23 @@
+.profile-container {
+  padding: 30px;
+  background: #f4f6f8;
+  min-height: calc(100vh - 60px);
+}
+
+.profile-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-card p {
+  margin: 10px 0;
+  font-size: 16px;
+}

@@ -1,0 +1,41 @@
+.rewards-container {
+  padding: 30px;
+  background: #f0fdf4;
+  min-height: calc(100vh - 64px);
+}
+
+.rewards-title {
+  font-size: 30px;
+  color: #064e3b;
+  margin-bottom: 20px;
+}
+
+.rewards-card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid #bbf7d0;
+  box-shadow: 0 10px 25px rgba(6, 78, 59, 0.12);
+  margin-bottom: 20px;
+}
+
+.reward-points {
+  font-size: 44px;
+  font-weight: bold;
+  color: #16a34a;
+  margin: 0;
+}
+
+.rewards-subtitle {
+  color: #064e3b;
+  margin-top: 25px;
+}
+
+.reward-history-card {
+  background: white;
+  padding: 16px;
+  border-left: 5px solid #16a34a;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(6, 78, 59, 0.08);
+}

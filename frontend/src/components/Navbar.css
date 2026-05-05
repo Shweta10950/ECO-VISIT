@@ -1,0 +1,47 @@
+.navbar {
+  height: 64px;
+  background: linear-gradient(90deg, #064e3b, #16a34a);
+  color: white;
+  padding: 0 26px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 6px 18px rgba(6, 78, 59, 0.25);
+}
+
+.navbar-brand {
+  font-size: 22px;
+  font-weight: 800;
+  margin-right: 10px;
+}
+
+.navbar-brand::before {
+  content: "🌿 ";
+}
+
+.navbar-link {
+  color: #ecfdf5;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.navbar-spacer {
+  margin-left: auto;
+}
+
+.navbar-user {
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 7px 10px;
+  border-radius: 20px;
+}
+
+.navbar-button {
+  background: #dc2626;
+  color: white;
+}
